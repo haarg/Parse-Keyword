@@ -1,6 +1,8 @@
 Revision history for Parse-Keyword
 
 {{$NEXT}}
+      - fix order of Pod sections to note that the module should not be used
+        at the top
 
 0.11  2026-12-15
       - use Sub::Util in tests rather than Sub::Name
