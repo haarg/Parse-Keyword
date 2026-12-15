@@ -14,6 +14,7 @@ use inc::MMHelper;
 my %WriteMakefileArgs = (
     NAME => 'Parse::Keyword',
     test => { TESTS => 't/*.t t/*/*.t' },
+    VERSION_FROM => 'lib/Parse/Keyword.pm',
     %{ inc::MMHelper::mm_args() },
 );
 

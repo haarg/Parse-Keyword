@@ -11,7 +11,7 @@ use XSLoader;
 
 XSLoader::load(
     __PACKAGE__,
-    exists $Parse::Keyword::{VERSION} ? ${ $Parse::Keyword::{VERSION} } : (),
+    $VERSION,
 );
 
 =head1 SYNOPSIS
