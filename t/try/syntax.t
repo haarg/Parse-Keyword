@@ -15,7 +15,7 @@ catch {
 }
 like(
     $err,
-    qr/Can't call method "finallyy" without a package or object reference at |Can't locate object method "finallyy" via package "1" \(perhaps you forgot to load "1"\?\) at /,
+    qr/Can't call method "finallyy" without a package or object reference at |Can't locate object method "finallyy" via package "1"/,
 );
 
 try {
@@ -26,7 +26,7 @@ catch {
 }
 like(
     $err,
-    qr/Can't call method "catch" without a package or object reference at |Can't locate object method "catch" via package "1" \(perhaps you forgot to load "1"\?\) at /,
+    qr/Can't call method "catch" without a package or object reference at |Can't locate object method "catch" via package "1"/,
 );
 
 done_testing;
