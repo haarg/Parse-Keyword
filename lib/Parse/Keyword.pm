@@ -42,20 +42,20 @@ XSLoader::load(
       return (sub { ($try, $catch) }, 1);
   }
 
-=head1 DESCRIPTION
-
-=head2 DO NOT USE!
+=head1 DO NOT USE!
 
 This module has fundamental errors in the way it handles closures, which are
 not fixable. Runtime keywords will never be able to work properly with the
-current design of this module. There are certain cases where this module is
-still safe to use (keywords that only have effect at compile time, or keywords
+current design of this module. There are certain cases where this module may
+be safe to use (keywords that only have effect at compile time, or keywords
 that never call any of the C<parse_*> functions), but that is limiting enough
-to make this module mostly worthless, and I likely won't be continuing to
-maintain it. Be warned!
+to make this module mostly worthless.
 
-B<< NOTE: The API of this module is still in flux. I may make
-backwards-incompatible changes as I figure out how it should look. >>
+This module is only getting minimal maintenance to keep it functioning in its
+current form with new perl releases. If a new perl release requires more than
+a trivial fix to this module, it will remain broken.
+
+=head1 DESCRIPTION
 
 This module allows you to write keyword-based syntax extensions without
 requiring you to write any C code yourself. It is similar to L<Devel::Declare>,
