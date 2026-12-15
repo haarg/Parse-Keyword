@@ -1,5 +1,7 @@
 Revision history for Parse-Keyword
 
+{{$NEXT}}
+
 0.11  2026-12-15
       - use Sub::Util in tests rather than Sub::Name
       - run try/catch tests without needing Try::Tiny
