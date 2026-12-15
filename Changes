@@ -1,5 +1,7 @@
 Revision history for Parse-Keyword
 
+{{$NEXT}}
+
 0.12  2026-12-15
       - fix order of Pod sections to note that the module should not be used
         at the top
